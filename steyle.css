@@ -1,0 +1,8 @@
+#main-title {
+  text-align: center;
+  text-decoration: underline;
+  color: blue;
+}
+#main-title:hover {
+  font: size 2px;
+}
